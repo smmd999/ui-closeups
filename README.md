@@ -61,7 +61,7 @@ You can add your own references to any of these. Everything is saved in `shots/`
 
 - [SKILL.md](SKILL.md): how the agent works, start to finish
 - [RULES.md](RULES.md): the design rules
-- [references/](references/): close-ups to study, with notes on each. They belong to their makers and are here for study only
+- [References and credits](references/README.md#creators) — Close-ups by [Michael Nowak](https://x.com/mnowakdesign), [Tran Mau Tri Tam](https://x.com/tranmautritam) and [Kadir](https://x.com/kadircalik), shared here for study only.
 - [examples/](examples/): finished sets
 - [scripts/shots.mjs](scripts/shots.mjs): captures pages, exports shots and builds collages
 

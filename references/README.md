@@ -2,6 +2,14 @@
 
 Real close-ups to study for craft. They belong to the people who made them. Learn from them, but never copy their ideas, products or artwork.
 
+## Creators
+
+- **[Michael Nowak (@mnowakdesign)](https://x.com/mnowakdesign)** — Focus timeline, report card, day picker and start button. “Some fresh mobile UI details.”
+- **[Tran Mau Tri Tam (@tranmautritam)](https://x.com/tranmautritam)** — Status chips and their Figma settings. “Okay, this is how I polish status chips. Steal it.”
+- **[Kadir (@kadircalik)](https://x.com/kadircalik)** — Collection folders, from the video “Making a new folder should feel nice”.
+
+## Study notes
+
 | Image | What to study |
 | --- | --- |
 | [focus-timeline](focus-timeline.webp) | Blocks lit from the edges in: deeper colour at the rim and top, calm centre. The legend swatches are the same blocks, made small |
