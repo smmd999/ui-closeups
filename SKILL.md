@@ -17,8 +17,8 @@ Open the images themselves and zoom in on corners, edges, light, icons and spaci
 
 - If the user gave references, study those first. They win over everything here.
 - Study every image in [references/](references/), using the notes in its [README](references/README.md). They show the level of craft to reach.
-- Then look at [examples/](examples/), which are finished sets made with these rules.
-- The ideas, products and jokes in both folders are used up, so don't reuse them.
+- Then look at [examples/](examples/) for finish, spacing and how a set holds together. Leave out the visual jokes and hyper-realistic props from older examples.
+- The ideas and products in both folders are used up, so don't reuse them.
 - Look in `shots/` for earlier sets, and don't repeat those ideas either.
 
 ## Capture
@@ -32,9 +32,9 @@ Open the images themselves and zoom in on corners, edges, light, icons and spaci
 ## Create
 
 1. Write down several ideas in a line or two each. Drop any that could belong to any company, need explaining, or have been done in `references/`, `examples/` or `shots/`. Keep the strongest.
-2. For a set, decide what ties it together, then give each shot its own layout and its own made object.
-3. Build each shot as one HTML file in `shots/<set-name>/`, named `1-name.html`, `2-name.html` and so on. The page is 320 × 400 CSS pixels and is exported 10 times larger. Design at true UI size for that frame: text around 15 to 26px, controls 28 to 48px tall.
-4. Draw the made object properly, with SVG, canvas or code that paints pixels. It carries the shot, so give it the most time. Never use an emoji or a stock icon for it.
+2. For a set, decide what ties it together, then give each shot its own layout and its own main UI detail.
+3. Build each shot as one HTML file in `shots/<set-name>/`, named `1-name.html`, `2-name.html` and so on. The page is 320 × 400 CSS pixels and is exported 10 times larger. Design at true UI size for that frame: text around 15 to 26px, controls 28 to 48px tall. Leave `letter-spacing` at 0.
+4. Pick the one UI detail that carries the shot, such as a slider, a toggle, a status or a menu, and give it the most time. Use SVG art where it helps someone understand the feature or its state. The interaction should make sense without a punchline.
 5. Render, look, fix, and render again. Expect several rounds.
 
 ### Edge light
@@ -81,7 +81,7 @@ Useful options:
 
 ## Before you deliver
 
-1. Open every image at full size and check the edges, text and made object.
+1. Open every image at full size and check the edges, text and main detail.
 2. Open the collage or the full set side by side. Check that it reads as one set, and that no two shots look joined.
 3. Reread [RULES.md](RULES.md) and the user's request. Go through the rules line by line, and fix whatever fails.
 4. For a set, save a collage as well. Show the images, say where they are saved, and keep the message short.
