@@ -72,4 +72,8 @@ You can add your own references to any of these. Everything is saved in `shots/`
 
 The first run installs one small package, `playwright-core`.
 
-Want me to adapt this workflow to your own product? [See my work](https://sarmad.design).
+### Work with Sarmad
+
+For a client example of my interface work, see [Karma, an iOS app I built in SwiftUI](https://sarmad.design/karma/).
+
+I’m [Sarmad A](https://github.com/smmd999), an independent design engineer in Toronto. I redesign startup products, ship the changes in your repository and set up design systems for your team and coding agents. [Services and pricing](https://sarmad.design/machine/#services) · [Free video audit](https://sarmad.design/audit/)
